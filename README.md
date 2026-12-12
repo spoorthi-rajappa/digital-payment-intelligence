@@ -209,3 +209,28 @@ The dashboard will open in your web browser at the local Streamlit address.
   ## 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## 📸 Project Dashboard Screenshots
+
+Explore the different modules of our Digital Payment Anomaly & Customer Dispute Intelligence system.
+
+### 🏠 Home Dashboard
+
+![Home Dashboard](screenshots/home.png)
+### 📊 Transaction Analysis
+
+![Transaction Analysis](screenshots/transaction-analysis.png)
+![Transaction Analysis](screenshots/transaction-analysis(2).png)
+### 🛡️ Fraud Detection
+
+![Fraud Detection](screenshots/fraud-detection.png)
+### 🔍 Live Fraud Prediction
+
+![Live Fraud Prediction](screenshots/live-fraud-detection.png)
+### 📝 Customer Complaint Intelligence
+
+![Customer Complaint Intelligence](screenshots/cust-comp-intel.png)
+### 🏪 Merchant Analysis
+
+![Merchant Analysis](screenshots/merchant-analysis.png)
+
