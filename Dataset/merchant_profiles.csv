@@ -1,0 +1,11 @@
+Merchant_ID,Merchant_Name,Category,Country,Risk_Level,Status
+M001,Amazon,Shopping,India,Low,Active
+M002,Flipkart,Shopping,India,Low,Active
+M003,ABC_Store,Electronics,India,Medium,Active
+M004,QuickPay,Digital Services,India,High,Active
+M005,FreshMart,Grocery,India,Low,Active
+M006,TravelWorld,Travel,India,Medium,Active
+M007,OnlineDeals,Shopping,India,High,Inactive
+M008,FoodExpress,Food,India,Low,Active
+M009,TechZone,Electronics,India,Medium,Active
+M010,EasyRecharge,Digital Services,India,Medium,Active

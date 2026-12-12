@@ -1,0 +1,21 @@
+Complaint_ID,Complaint
+1,Money deducted but payment failed
+2,I did not make this transaction
+3,Refund not received after cancellation
+4,Payment was deducted twice
+5,My transaction is still pending
+6,Unauthorized payment from my account
+7,Merchant did not deliver my product
+8,Refund is taking too long
+9,Wrong amount was charged
+10,UPI payment failed but money was deducted
+11,I received my refund successfully
+12,My account was charged without permission
+13,Payment is stuck and not completed
+14,Duplicate transaction occurred
+15,I cannot access my payment history
+16,Money transferred to the wrong account
+17,Merchant is not responding to my complaint
+18,Transaction completed successfully
+19,I was charged an extra amount
+20,My refund has not been credited

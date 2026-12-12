@@ -1,0 +1,21 @@
+Complaint_ID,Complaint,Category,Urgency,Sentiment,Cluster
+1,Money deducted but payment failed,Payment Failure,Medium,Negative,2
+2,I did not make this transaction,Unauthorized Transaction,High,Negative,0
+3,Refund not received after cancellation,Refund Issue,Medium,Negative,3
+4,Payment was deducted twice,Incorrect or Duplicate Charge,Medium,Negative,2
+5,My transaction is still pending,Payment Failure,Medium,Negative,0
+6,Unauthorized payment from my account,Unauthorized Transaction,High,Negative,1
+7,Merchant did not deliver my product,Merchant Issue,Low,Negative,0
+8,Refund is taking too long,Refund Issue,Medium,Negative,3
+9,Wrong amount was charged,Incorrect or Duplicate Charge,Medium,Negative,1
+10,UPI payment failed but money was deducted,Payment Failure,Medium,Negative,2
+11,I received my refund successfully,Refund Issue,Medium,Positive,3
+12,My account was charged without permission,Unauthorized Transaction,High,Negative,1
+13,Payment is stuck and not completed,Payment Failure,Medium,Negative,0
+14,Duplicate transaction occurred,Incorrect or Duplicate Charge,Medium,Negative,0
+15,I cannot access my payment history,Account or History Issue,Low,Neutral,2
+16,Money transferred to the wrong account,Incorrect Transfer,High,Negative,1
+17,Merchant is not responding to my complaint,Merchant Issue,Medium,Negative,0
+18,Transaction completed successfully,Payment Success,Low,Positive,0
+19,I was charged an extra amount,Incorrect or Duplicate Charge,Medium,Negative,1
+20,My refund has not been credited,Refund Issue,Medium,Neutral,3
